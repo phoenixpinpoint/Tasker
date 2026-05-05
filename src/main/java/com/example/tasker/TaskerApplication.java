@@ -1,4 +1,4 @@
-package com.example.restservice;
+package com.example.tasker;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @SpringBootApplication
-public class RestServiceApplication {
+public class TaskerApplication {
 
   @RequestMapping("/hello")
   public String hello() {
@@ -15,7 +15,7 @@ public class RestServiceApplication {
   }
 
   public static void main(String[] args) {
-    SpringApplication.run(RestServiceApplication.class, args);
+    SpringApplication.run(TaskerApplication.class, args);
   }
 
 }
